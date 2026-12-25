@@ -507,6 +507,30 @@
       "manifest_digest": "67f0e1e488dbfd15"
     },
     {
+      "id": "rheon-sockets",
+      "name": "rheon-sockets",
+      "version": "0.1.0",
+      "description": "What is listening on this machine: one record per socket, with who holds it.",
+      "author": "takakix2",
+      "bin_name": "rheon-sockets",
+      "runtime": "binary",
+      "usage": "rheon-sockets | filter-json --fields proto,addr,port,process",
+      "license": "MIT",
+      "tags": [
+        "system",
+        "source",
+        "official"
+      ],
+      "min_hsh_version": "0.1.0",
+      "platforms": [
+        "linux-x86_64"
+      ],
+      "build_ids": {
+        "linux-x86_64": "80901833e"
+      },
+      "manifest_digest": "22c6e597dde06c1b"
+    },
+    {
       "id": "rheon-sort",
       "name": "rheon-sort",
       "version": "1.2.0",
