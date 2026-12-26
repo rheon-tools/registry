@@ -138,6 +138,30 @@
       "manifest_digest": "2bf86178f1bd006f"
     },
     {
+      "id": "rheon-dupes",
+      "name": "rheon-dupes",
+      "version": "0.1.0",
+      "description": "Files with the same content: one record per group, the most wasteful first.",
+      "author": "takakix2",
+      "bin_name": "rheon-dupes",
+      "runtime": "binary",
+      "usage": "rheon-dupes ~/Videos | rheon-head -n 10",
+      "license": "MIT",
+      "tags": [
+        "filesystem",
+        "source",
+        "official"
+      ],
+      "min_hsh_version": "0.1.0",
+      "platforms": [
+        "linux-x86_64"
+      ],
+      "build_ids": {
+        "linux-x86_64": "f2eebc0b2"
+      },
+      "manifest_digest": "42e7936927db80b8"
+    },
+    {
       "id": "rheon-env",
       "name": "rheon-env",
       "version": "0.1.2",
