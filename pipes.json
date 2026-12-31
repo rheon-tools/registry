@@ -223,7 +223,7 @@
     {
       "id": "rheon-eye",
       "name": "rheon-eye",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "description": "High-speed filesystem scanner. Streams directory structure as Rheon NDJSON.",
       "author": "takakix2",
       "bin_name": "rheon-eye",
@@ -245,11 +245,11 @@
         "flux-eye"
       ],
       "build_ids": {
-        "linux-x86_64": "6237e1d78",
-        "windows-x86_64": "6237e1d78",
-        "macos-aarch64": "6237e1d78"
+        "linux-x86_64": "589e508de",
+        "windows-x86_64": "589e508de",
+        "macos-aarch64": "589e508de"
       },
-      "manifest_digest": "0c7653d339c303e1"
+      "manifest_digest": "8dba3ddb7ae7e012"
     },
     {
       "id": "rheon-file",
@@ -448,7 +448,7 @@
     {
       "id": "rheon-priority",
       "name": "rheon-priority",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "description": "Ranks file records by how recently and how often they were touched.",
       "bin_name": "rheon-priority",
       "runtime": "binary",
@@ -462,11 +462,11 @@
         "flux-priority"
       ],
       "build_ids": {
-        "linux-x86_64": "1311bf3f0",
-        "windows-x86_64": "1311bf3f0",
-        "macos-aarch64": "4456e6e4c"
+        "linux-x86_64": "589e508de",
+        "windows-x86_64": "589e508de",
+        "macos-aarch64": "589e508de"
       },
-      "manifest_digest": "bfe07ebb3f6bd447"
+      "manifest_digest": "5a2ee288b7ad049e"
     },
     {
       "id": "rheon-proc",
