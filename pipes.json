@@ -86,7 +86,7 @@
     {
       "id": "rheon-check",
       "name": "rheon-check",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Checks that Rheon records, wherever they came from, follow the specification.",
       "author": "takakix2",
       "bin_name": "rheon-check",
@@ -105,11 +105,11 @@
         "macos-aarch64"
       ],
       "build_ids": {
-        "linux-x86_64": "9eeff3891",
-        "windows-x86_64": "9eeff3891",
-        "macos-aarch64": "9eeff3891"
+        "linux-x86_64": "28542c0d4",
+        "windows-x86_64": "28542c0d4",
+        "macos-aarch64": "28542c0d4"
       },
-      "manifest_digest": "65f2ca08cd40cfb7"
+      "manifest_digest": "5b66e54ae8e603fe"
     },
     {
       "id": "rheon-count",
@@ -724,6 +724,30 @@
         "linux-x86_64": "9eeff3891"
       },
       "manifest_digest": "0b7296f3e81bde3b"
+    },
+    {
+      "id": "rheon-watch",
+      "name": "rheon-watch",
+      "version": "0.1.0",
+      "description": "What changes in a folder as it happens: made, saved, moved, deleted.",
+      "author": "takakix2",
+      "bin_name": "rheon-watch",
+      "runtime": "binary",
+      "usage": "rheon-watch --settle 1s src",
+      "license": "MIT",
+      "tags": [
+        "filesystem",
+        "source",
+        "official"
+      ],
+      "min_hsh_version": "0.1.0",
+      "platforms": [
+        "linux-x86_64"
+      ],
+      "build_ids": {
+        "linux-x86_64": "28542c0d4"
+      },
+      "manifest_digest": "fe35fb0a5b4a58e3"
     },
     {
       "id": "rheon-wc",
