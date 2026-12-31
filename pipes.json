@@ -84,6 +84,34 @@
       "manifest_digest": "c7076646ad9a81a5"
     },
     {
+      "id": "rheon-check",
+      "name": "rheon-check",
+      "version": "0.1.0",
+      "description": "Checks that Rheon records, wherever they came from, follow the specification.",
+      "author": "takakix2",
+      "bin_name": "rheon-check",
+      "runtime": "binary",
+      "usage": "rheon-check --summary journal.ndjson",
+      "license": "MIT",
+      "tags": [
+        "conformance",
+        "testing",
+        "official"
+      ],
+      "min_hsh_version": "0.1.0",
+      "platforms": [
+        "linux-x86_64",
+        "windows-x86_64",
+        "macos-aarch64"
+      ],
+      "build_ids": {
+        "linux-x86_64": "9eeff3891",
+        "windows-x86_64": "9eeff3891",
+        "macos-aarch64": "9eeff3891"
+      },
+      "manifest_digest": "65f2ca08cd40cfb7"
+    },
+    {
       "id": "rheon-count",
       "name": "rheon-count",
       "version": "1.1.0",
@@ -273,6 +301,33 @@
         "macos-aarch64": "4456e6e4c"
       },
       "manifest_digest": "2505a5ac463fb060"
+    },
+    {
+      "id": "rheon-git",
+      "name": "rheon-git",
+      "version": "0.2.0",
+      "description": "git status, log and branch, answered as Rheon records with --rheon.",
+      "author": "takakix2",
+      "bin_name": "rheon-git",
+      "runtime": "binary",
+      "usage": "rheon-git --rheon status",
+      "license": "MIT",
+      "tags": [
+        "git",
+        "official"
+      ],
+      "min_hsh_version": "0.1.0",
+      "platforms": [
+        "linux-x86_64",
+        "windows-x86_64",
+        "macos-aarch64"
+      ],
+      "build_ids": {
+        "linux-x86_64": "9eeff3891",
+        "windows-x86_64": "9eeff3891",
+        "macos-aarch64": "9eeff3891"
+      },
+      "manifest_digest": "e0ba177a27025312"
     },
     {
       "id": "rheon-grep",
@@ -645,6 +700,30 @@
         "macos-aarch64": "6237e1d78"
       },
       "manifest_digest": "58c2c41f3c1b95b9"
+    },
+    {
+      "id": "rheon-units",
+      "name": "rheon-units",
+      "version": "0.2.0",
+      "description": "systemd services and timers: how each last ended, or when it runs next.",
+      "author": "takakix2",
+      "bin_name": "rheon-units",
+      "runtime": "binary",
+      "usage": "rheon-units --failed",
+      "license": "MIT",
+      "tags": [
+        "system",
+        "source",
+        "official"
+      ],
+      "min_hsh_version": "0.1.0",
+      "platforms": [
+        "linux-x86_64"
+      ],
+      "build_ids": {
+        "linux-x86_64": "9eeff3891"
+      },
+      "manifest_digest": "0b7296f3e81bde3b"
     },
     {
       "id": "rheon-wc",

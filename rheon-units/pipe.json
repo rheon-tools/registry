@@ -1,0 +1,28 @@
+{
+  "$schema": "https://oh-my-hsh.navii.online/schemas/pipe-v1.json",
+  "id": "rheon-units",
+  "name": "rheon-units",
+  "bin_name": "rheon-units",
+  "version": "0.2.0",
+  "description": "systemd services and timers: how each last ended, or when it runs next.",
+  "usage": "rheon-units --failed",
+  "author": "takakix2",
+  "license": "MIT",
+  "runtime": "binary",
+  "tags": [
+    "system",
+    "source",
+    "official"
+  ],
+  "min_hsh_version": "0.1.0",
+  "category": "source",
+  "side_effects": [],
+  "observes": [
+    "system"
+  ],
+  "verbs": [],
+  "notes": "Asks the systemctl on PATH and only looks: show and list-timers are all it is told to do. Linux with systemd only.\n\nOne service:observed per service (result, exit_code or signal, last_run_failed, pid, times) and one timer:observed per timer (next_time, last_time, activates), then units-stats:complete with how many were looked at, how many have failed and which NAMEs are missing. --user asks your own user manager; --failed, --last-run-failed and NAMEs narrow the records. last_run_failed stays true after systemctl reset-failed, when --failed says nothing.\n\nCommands, environments and descriptions are not shown: they can hold keys.",
+  "platforms": [
+    "linux-x86_64"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://oh-my-hsh.navii.online/schemas/pipe-v1.json",
+  "id": "rheon-git",
+  "name": "rheon-git",
+  "bin_name": "rheon-git",
+  "version": "0.2.0",
+  "description": "git status, log and branch, answered as Rheon records with --rheon.",
+  "usage": "rheon-git --rheon status",
+  "author": "takakix2",
+  "license": "MIT",
+  "runtime": "binary",
+  "side_effects": [],
+  "tags": [
+    "git",
+    "official"
+  ],
+  "min_hsh_version": "0.1.0",
+  "verbs": [],
+  "notes": "Without --rheon every argument goes to git and the answer is git's. With --rheon: status gives one change:observed per path, log one commit:observed per commit, branch one branch:observed per local branch with how many of its commits are on no remote. The final git-stats:complete says where the repository stands.\n\nIt asks the git on PATH every time and only looks: there is no other verb, the index is not refreshed, nothing is fetched, log --output is refused, and so is every use of branch but listing.",
+  "platforms": [
+    "linux-x86_64",
+    "windows-x86_64",
+    "macos-aarch64"
+  ]
+}

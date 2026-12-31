@@ -1,0 +1,26 @@
+{
+  "$schema": "https://oh-my-hsh.navii.online/schemas/pipe-v1.json",
+  "id": "rheon-check",
+  "name": "rheon-check",
+  "bin_name": "rheon-check",
+  "version": "0.1.0",
+  "description": "Checks that Rheon records, wherever they came from, follow the specification.",
+  "usage": "rheon-check --summary journal.ndjson",
+  "author": "takakix2",
+  "license": "MIT",
+  "runtime": "binary",
+  "side_effects": [],
+  "tags": [
+    "conformance",
+    "testing",
+    "official"
+  ],
+  "min_hsh_version": "0.1.0",
+  "verbs": [],
+  "notes": "Reads NDJSON files or stdin and names each line that breaks PROTOCOL_v1: not JSON, a missing or malformed envelope field, a missing required field of a registered signal. An unknown signal or a loose type is a warning. --whole also asks for the final `complete` and its count (CLI_PROFILE 2.9). --summary counts the same findings together; --json writes them as finding:reported records and ends with check-stats:complete.\n\nThe three checkers answer different questions: rheon-lint reads declarations, rheon-conform fires tools, rheon-check reads records -- of any program, also one that is not installed here. The Signal Registry is built in; --registry FILE uses another copy.\n\n`verbs` is empty and there is no `category` ON PURPOSE: what it gives is a verdict, not a stage of a stream. Exit 0 conforms, 1 does not, 2 wrong use or an unreadable file. With --json, exit 1 comes with records on stdout, which CLI_PROFILE 2.8 does not allow a failing command; here 1 is the answer, not a failure, so this tool does not claim rheon-cli/v1. When a file could not be read the final `complete` is left out.",
+  "platforms": [
+    "linux-x86_64",
+    "windows-x86_64",
+    "macos-aarch64"
+  ]
+}
