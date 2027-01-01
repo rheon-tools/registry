@@ -3,7 +3,7 @@
   "id": "rheon-watch",
   "name": "rheon-watch",
   "bin_name": "rheon-watch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "What changes in a folder as it happens: made, saved, moved, deleted.",
   "usage": "rheon-watch --settle 1s src",
   "author": "takakix2",
@@ -21,8 +21,10 @@
     "filesystem"
   ],
   "verbs": [],
-  "notes": "Only looks: it never runs a command when something changes. Linux only, with inotify.\n\nOne record per change, as it happens: file:created, file:modified, file:deleted or file:moved (path is the old name, dest the new one), with is_dir for a folder. One save is one record, also through a temporary file. What is there at the start is not told; a line on standard error says when watching begins. Skips what rheon-eye skips; --no-ignore looks at everything.\n\nIt runs until it is stopped, so give it an end: --settle 1s waits for the first change and ends when nothing changed for a second, --for 10m ends after that time, --limit N after N records. The last record is watch-stats:complete with the reason, or truncated for --limit; without one, something is missing.",
+  "notes": "Only looks: it never runs a command when something changes. It uses inotify on Linux, FSEvents on macOS and ReadDirectoryChangesW on Windows.\n\nOne record per change, as it happens: file:created, file:modified, file:deleted or file:moved (path is the old name, dest the new one), with is_dir for a folder. One save is one record, also through a temporary file. What is there at the start is not told; a line on standard error says when watching begins. Skips what rheon-eye skips; --no-ignore looks at everything.\n\nIt runs until it is stopped, so give it an end: --settle 1s waits for the first change and ends when nothing changed for a second, --for 10m ends after that time, --limit N after N records. The last record is watch-stats:complete with the reason, or truncated for --limit; without one, something is missing.",
   "platforms": [
-    "linux-x86_64"
+    "linux-x86_64",
+    "macos-aarch64",
+    "windows-x86_64"
   ]
 }

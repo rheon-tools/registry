@@ -223,7 +223,7 @@
     {
       "id": "rheon-eye",
       "name": "rheon-eye",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "description": "High-speed filesystem scanner. Streams directory structure as Rheon NDJSON.",
       "author": "takakix2",
       "bin_name": "rheon-eye",
@@ -245,11 +245,11 @@
         "flux-eye"
       ],
       "build_ids": {
-        "linux-x86_64": "589e508de",
-        "windows-x86_64": "589e508de",
-        "macos-aarch64": "589e508de"
+        "linux-x86_64": "5b5af616a",
+        "windows-x86_64": "5b5af616a",
+        "macos-aarch64": "5b5af616a"
       },
-      "manifest_digest": "8dba3ddb7ae7e012"
+      "manifest_digest": "d1d8da4ce7abfb25"
     },
     {
       "id": "rheon-file",
@@ -728,7 +728,7 @@
     {
       "id": "rheon-watch",
       "name": "rheon-watch",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "What changes in a folder as it happens: made, saved, moved, deleted.",
       "author": "takakix2",
       "bin_name": "rheon-watch",
@@ -742,12 +742,16 @@
       ],
       "min_hsh_version": "0.1.0",
       "platforms": [
-        "linux-x86_64"
+        "linux-x86_64",
+        "macos-aarch64",
+        "windows-x86_64"
       ],
       "build_ids": {
-        "linux-x86_64": "28542c0d4"
+        "linux-x86_64": "5b5af616a",
+        "macos-aarch64": "5b5af616a",
+        "windows-x86_64": "5b5af616a"
       },
-      "manifest_digest": "fe35fb0a5b4a58e3"
+      "manifest_digest": "0ac21cb8b33a9e6e"
     },
     {
       "id": "rheon-wc",
