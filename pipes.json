@@ -86,7 +86,7 @@
     {
       "id": "rheon-check",
       "name": "rheon-check",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Checks that Rheon records, wherever they came from, follow the specification.",
       "author": "takakix2",
       "bin_name": "rheon-check",
@@ -105,11 +105,11 @@
         "macos-aarch64"
       ],
       "build_ids": {
-        "linux-x86_64": "28542c0d4",
-        "windows-x86_64": "28542c0d4",
-        "macos-aarch64": "28542c0d4"
+        "linux-x86_64": "05fc1b670",
+        "windows-x86_64": "05fc1b670",
+        "macos-aarch64": "05fc1b670"
       },
-      "manifest_digest": "5b66e54ae8e603fe"
+      "manifest_digest": "34073a5c556ad1a9"
     },
     {
       "id": "rheon-count",
@@ -168,7 +168,7 @@
     {
       "id": "rheon-dupes",
       "name": "rheon-dupes",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Files with the same content: one record per group, the most wasteful first.",
       "author": "takakix2",
       "bin_name": "rheon-dupes",
@@ -182,12 +182,16 @@
       ],
       "min_hsh_version": "0.1.0",
       "platforms": [
-        "linux-x86_64"
+        "linux-x86_64",
+        "macos-aarch64",
+        "windows-x86_64"
       ],
       "build_ids": {
-        "linux-x86_64": "f2eebc0b2"
+        "linux-x86_64": "05fc1b670",
+        "macos-aarch64": "05fc1b670",
+        "windows-x86_64": "05fc1b670"
       },
-      "manifest_digest": "42e7936927db80b8"
+      "manifest_digest": "93585da04de36aa3"
     },
     {
       "id": "rheon-env",
@@ -588,7 +592,7 @@
     {
       "id": "rheon-sockets",
       "name": "rheon-sockets",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "What is listening on this machine: one record per socket, with who holds it.",
       "author": "takakix2",
       "bin_name": "rheon-sockets",
@@ -602,12 +606,16 @@
       ],
       "min_hsh_version": "0.1.0",
       "platforms": [
-        "linux-x86_64"
+        "linux-x86_64",
+        "macos-aarch64",
+        "windows-x86_64"
       ],
       "build_ids": {
-        "linux-x86_64": "80901833e"
+        "linux-x86_64": "05fc1b670",
+        "macos-aarch64": "05fc1b670",
+        "windows-x86_64": "05fc1b670"
       },
-      "manifest_digest": "22c6e597dde06c1b"
+      "manifest_digest": "7c5e4f822477c38f"
     },
     {
       "id": "rheon-sort",

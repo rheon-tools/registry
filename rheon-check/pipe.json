@@ -3,7 +3,7 @@
   "id": "rheon-check",
   "name": "rheon-check",
   "bin_name": "rheon-check",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Checks that Rheon records, wherever they came from, follow the specification.",
   "usage": "rheon-check --summary journal.ndjson",
   "author": "takakix2",

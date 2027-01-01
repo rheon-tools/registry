@@ -3,7 +3,7 @@
   "id": "rheon-sockets",
   "name": "rheon-sockets",
   "bin_name": "rheon-sockets",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "What is listening on this machine: one record per socket, with who holds it.",
   "usage": "rheon-sockets | filter-json --fields proto,addr,port,process",
   "author": "takakix2",
@@ -27,8 +27,10 @@
       "args": []
     }
   ],
-  "notes": "ss -ltunp for records: TCP sockets that listen and UDP sockets without a peer, read from /proc. Linux only (--from replays a kept look on any OS).\n\nOwners come from /proc/<pid>/fd, which shows only the processes you may inspect. A socket whose owner is not visible has null pid, process and pids -- never a guess -- and the last record counts them (owner_unknown). pids lists every visible owner; processes_unreadable in the last record counts the processes that could not be inspected, any of which may hold a socket too. Kernel threads and processes that have ended have no descriptors and are not counted. Run it as root to see every owner. --proc DIR reads a host's /proc mounted elsewhere.",
+  "notes": "ss -ltunp for records: TCP sockets that listen and UDP sockets without a peer, on Linux (/proc), macOS (libproc) and Windows (IP Helper). It needs no administrator.\n\nA socket whose owner is not visible has null pid, process and pids -- never a guess -- and the last record counts them (owner_unknown). pids lists every visible owner; processes_unreadable in the last record counts the processes that could not be inspected, any of which may hold a socket too.\n\nOn macOS only the sockets of your own processes are found: when processes_unreadable is not 0, others may be listening. On Windows the owner is the process that made the socket. uid is null on both. On Linux, run it as root to see every owner; --proc DIR reads a host's /proc mounted elsewhere.",
   "platforms": [
-    "linux-x86_64"
+    "linux-x86_64",
+    "macos-aarch64",
+    "windows-x86_64"
   ]
 }

@@ -3,7 +3,7 @@
   "id": "rheon-dupes",
   "name": "rheon-dupes",
   "bin_name": "rheon-dupes",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Files with the same content: one record per group, the most wasteful first.",
   "usage": "rheon-dupes ~/Videos | rheon-head -n 10",
   "author": "takakix2",
@@ -34,8 +34,10 @@
       "args": []
     }
   ],
-  "notes": "fdupes for records, Linux only. It only reads: nothing is deleted. wasted is what deleting all but one of a group would free; hard links are one file, since deleting one frees nothing. Symbolic links are not followed. Hidden files are included and .gitignore is not read.\n\nFiles are told apart by size, then BLAKE3 (small ones whole, big ones their two ends), then big ones byte by byte. --sha256 adds the digest of each group; nothing is decided by it, and groups of big files take longer with it. Files that could not be examined, or changed meanwhile, are named on stderr and counted in skipped.",
+  "notes": "fdupes for records, on Linux, macOS and Windows. It only reads: nothing is deleted. wasted is what deleting all but one of a group would free; hard links are one file, since deleting one frees nothing. Clones on macOS (APFS) share their space and are not in wasted; on btrfs, XFS and ReFS they are not noticed. Links are not followed. Hidden files are included and .gitignore is not read.\n\nFiles are told apart by size, then BLAKE3 (small ones whole, big ones their two ends), then big ones byte by byte. --sha256 adds the digest of each group; nothing is decided by it, and groups of big files take longer with it. Files that could not be examined, or changed meanwhile, are named on stderr and counted in skipped. Files that are only in a cloud (iCloud, OneDrive) are never opened, so nothing is downloaded; they are counted in skipped too.",
   "platforms": [
-    "linux-x86_64"
+    "linux-x86_64",
+    "macos-aarch64",
+    "windows-x86_64"
   ]
 }
